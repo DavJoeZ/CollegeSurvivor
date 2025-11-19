@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d6f77c1275a5e34d8ee0cf08758a97a, type: 3}
+  m_Name: Paint Storm
+  m_EditorClassIdentifier: 
+  skillName: Paint Storm
+  icon: {fileID: 21300000, guid: bf66dda466eedf644acd805c6019cc4c, type: 3}
+  description: Michael summon a paint storm by throwing his spesial paint tube to
+    the sky, dealing AOE damage to a large area
+  cooldown: 45
+  skillType: 0
+  procEffect: {fileID: 7381479342620786082, guid: 9c0552c2061d667489527754bf8cae63, type: 3}
+  buffToApply: {fileID: 0}
+  buffVariant: 0
+  skillPrefab: {fileID: 11400000, guid: 450f5cfbc3cd441419f7f627340b1200, type: 2}
+  duration: 10

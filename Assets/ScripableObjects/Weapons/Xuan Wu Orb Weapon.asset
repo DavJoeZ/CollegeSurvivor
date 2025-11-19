@@ -1,0 +1,233 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6252afc70c6551143a1e02d864fa5d09, type: 3}
+  m_Name: Xuan Wu Orb Weapon
+  m_EditorClassIdentifier: 
+  icon: {fileID: 21300000, guid: 9c098f9a01770b945a5980e9230b5ce1, type: 3}
+  maxLevel: 7
+  evolutionData: []
+  behaviour: OrbitingWeapon
+  baseStats:
+    name: Xuan Wu Orb
+    description: Inspired after the mythical beast Xuan Wu, regan made an orb that
+      can protect it's owner. Summon 2 orbiting orbs around the player and deals
+      10 damage on contact
+    projectilePrefab: {fileID: -7919922133984525086, guid: b14c8830ea6446148ad9fbcd810ecd00, type: 3}
+    laserPrefab: {fileID: 0}
+    auraPrefab: {fileID: 0}
+    splashEffect: {fileID: 0}
+    hitEffect: {fileID: 0}
+    procEffect: {fileID: 0}
+    spawnVariance:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    lifeSpan: 4.5
+    damage: 10
+    damageVariance: 5
+    area: 2
+    speed: 2
+    cooldown: 6
+    projectileInterval: 0
+    knockback: 1
+    number: 2
+    piercing: 99
+    maxInstances: 99
+    appliedBuffs: []
+  linearGrowth:
+  - name: lv.2
+    description: Increase the rotation speed by 1
+    projectilePrefab: {fileID: 0}
+    laserPrefab: {fileID: 0}
+    auraPrefab: {fileID: 0}
+    splashEffect: {fileID: 0}
+    hitEffect: {fileID: 0}
+    procEffect: {fileID: 0}
+    spawnVariance:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    lifeSpan: 0
+    damage: 0
+    damageVariance: 0
+    area: 0
+    speed: 1
+    cooldown: 0
+    projectileInterval: 0
+    knockback: 0
+    number: 0
+    piercing: 0
+    maxInstances: 0
+    appliedBuffs: []
+  - name: lv.3
+    description: Increase the orbit radius by 0.5 and damage dealt by 5
+    projectilePrefab: {fileID: 0}
+    laserPrefab: {fileID: 0}
+    auraPrefab: {fileID: 0}
+    splashEffect: {fileID: 0}
+    hitEffect: {fileID: 0}
+    procEffect: {fileID: 0}
+    spawnVariance:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    lifeSpan: 0
+    damage: 5
+    damageVariance: 0
+    area: 0.5
+    speed: 0
+    cooldown: 0
+    projectileInterval: 0
+    knockback: 0
+    number: 0
+    piercing: 0
+    maxInstances: 0
+    appliedBuffs: []
+  - name: lv.4
+    description: Increase the number of orb orbiting by 1
+    projectilePrefab: {fileID: 0}
+    laserPrefab: {fileID: 0}
+    auraPrefab: {fileID: 0}
+    splashEffect: {fileID: 0}
+    hitEffect: {fileID: 0}
+    procEffect: {fileID: 0}
+    spawnVariance:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    lifeSpan: 0
+    damage: 0
+    damageVariance: 0
+    area: 0
+    speed: 0
+    cooldown: 0
+    projectileInterval: 0
+    knockback: 0
+    number: 0
+    piercing: 0
+    maxInstances: 0
+    appliedBuffs: []
+  - name: lv.5
+    description: Increase the duration of orbiting orb by 1.5 seconds
+    projectilePrefab: {fileID: 0}
+    laserPrefab: {fileID: 0}
+    auraPrefab: {fileID: 0}
+    splashEffect: {fileID: 0}
+    hitEffect: {fileID: 0}
+    procEffect: {fileID: 0}
+    spawnVariance:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    lifeSpan: 1.5
+    damage: 0
+    damageVariance: 0
+    area: 0
+    speed: 0
+    cooldown: 0
+    projectileInterval: 0
+    knockback: 0
+    number: 1
+    piercing: 0
+    maxInstances: 0
+    appliedBuffs: []
+  - name: lv.6
+    description: Increase the orbit speed by 1
+    projectilePrefab: {fileID: 0}
+    laserPrefab: {fileID: 0}
+    auraPrefab: {fileID: 0}
+    splashEffect: {fileID: 0}
+    hitEffect: {fileID: 0}
+    procEffect: {fileID: 0}
+    spawnVariance:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    lifeSpan: 0
+    damage: 0
+    damageVariance: 0
+    area: 0
+    speed: 1
+    cooldown: 0
+    projectileInterval: 0
+    knockback: 0
+    number: 0
+    piercing: 0
+    maxInstances: 0
+    appliedBuffs: []
+  - name: lv.7
+    description: Increase the number of orbiting orb by 2, damage by 10 and orbit
+      radius by 1
+    projectilePrefab: {fileID: 0}
+    laserPrefab: {fileID: 0}
+    auraPrefab: {fileID: 0}
+    splashEffect: {fileID: 0}
+    hitEffect: {fileID: 0}
+    procEffect: {fileID: 0}
+    spawnVariance:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    lifeSpan: 1.5
+    damage: 10
+    damageVariance: 0
+    area: 1
+    speed: 0
+    cooldown: 0
+    projectileInterval: 0
+    knockback: 0
+    number: 2
+    piercing: 0
+    maxInstances: 0
+    appliedBuffs: []
+  randomGrowth:
+  - name: 
+    description: 
+    projectilePrefab: {fileID: 0}
+    laserPrefab: {fileID: 0}
+    auraPrefab: {fileID: 0}
+    splashEffect: {fileID: 0}
+    hitEffect: {fileID: 0}
+    procEffect: {fileID: 0}
+    spawnVariance:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    lifeSpan: 0
+    damage: 1
+    damageVariance: 0
+    area: 0
+    speed: 0
+    cooldown: 0
+    projectileInterval: 0
+    knockback: 0
+    number: 0
+    piercing: 0
+    maxInstances: 0
+    appliedBuffs: []
+  useMouseAim: 0

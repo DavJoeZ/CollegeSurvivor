@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/HomeTown.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 0
+    path: Assets/Scenes/CharacterSelect.unity
+    guid: d0de396df38784a44b7f30771ccf5408
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: ee7cbd4656472d443aedcb48c9c18cbf
+  - enabled: 1
+    path: Assets/Scenes/AurumCollege.unity
+    guid: 4df52d8a428cbe1408d41533b609617f
+  - enabled: 1
+    path: Assets/Scenes/RIA.unity
+    guid: e3b258b41a93bf049a35784e549c82d0
+  - enabled: 1
+    path: Assets/Scenes/LuminoxAcademy.unity
+    guid: 949e5850df69d1e4dab2a186f0afba42
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0

@@ -1,0 +1,13 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: AC_Enemy_LuminoxRobotAbomination
+  m_Controller: {fileID: 9100000, guid: be80e786a498e904292827b8673123e0, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: dfd062a47e83d0b47b15d8c8e3899a0c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 17ab527716f5df4498741b4e098f4356, type: 2}

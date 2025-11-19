@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d6f77c1275a5e34d8ee0cf08758a97a, type: 3}
+  m_Name: Noir Blend
+  m_EditorClassIdentifier: 
+  skillName: Noir's blend
+  icon: {fileID: 21300000, guid: cde7570a055f0314c98ad17702e6b516, type: 3}
+  description: Anthony drink his special coffee blend that he perfected after many
+    many experiment, increasing anthony overall stats by 1.5x
+  cooldown: 60
+  skillType: 1
+  procEffect: {fileID: 7381479342620786082, guid: 9c0552c2061d667489527754bf8cae63, type: 3}
+  buffToApply: {fileID: 11400000, guid: aaa6b36184dd1bb499a7106c071b0e58, type: 2}
+  buffVariant: 0
+  skillPrefab: {fileID: 0}
+  duration: 7

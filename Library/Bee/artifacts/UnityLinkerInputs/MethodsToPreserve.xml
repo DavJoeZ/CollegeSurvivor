@@ -1,0 +1,102 @@
+<linker>
+	<assembly fullname="Assembly-CSharp" ignoreIfMissing="1">
+		<type fullname="AreaSelector">
+			<method name="selectNext"/>
+			<method name="selectPrevious"/>
+		</type>
+		<type fullname="AudioManager">
+			<method name="PlaySFX"/>
+			<method name="PlaySFX"/>
+			<method name="PlaySFX"/>
+			<method name="PlaySFX"/>
+			<method name="PlaySFX"/>
+			<method name="PlaySFX"/>
+		</type>
+		<type fullname="Character_Selector">
+			<method name="Select"/>
+			<method name="Select"/>
+			<method name="Select"/>
+			<method name="Select"/>
+		</type>
+		<type fullname="GameManager">
+			<method name="ResumeGame"/>
+			<method name="ResumeGame"/>
+			<method name="ResumeGame"/>
+			<method name="ResumeGame"/>
+			<method name="ResumeGame"/>
+			<method name="ResumeGame"/>
+		</type>
+		<type fullname="MainMenuManager">
+			<method name="BackToMainMenu"/>
+			<method name="BackToMainMenu"/>
+			<method name="BackToMainMenu"/>
+			<method name="BackToMainMenu"/>
+			<method name="BackToMainMenu"/>
+			<method name="BackToSelectCharacter"/>
+			<method name="GoToCredit"/>
+			<method name="GoToExitGame"/>
+			<method name="GoToInstruction"/>
+			<method name="GoToSelectCharacter"/>
+			<method name="GoToSelectStage"/>
+			<method name="GoToSetting"/>
+			<method name="GoToShop"/>
+			<method name="GoToSoundSetting"/>
+			<method name="SceneChange"/>
+			<method name="TrueExitGame"/>
+		</type>
+		<type fullname="Player_Stats">
+			<method name="Die"/>
+			<method name="Die"/>
+			<method name="Die"/>
+		</type>
+		<type fullname="Scene_Controller">
+			<method name="SceneChange"/>
+			<method name="SceneChange"/>
+			<method name="SceneChange"/>
+		</type>
+		<type fullname="UISiundController">
+			<method name="MusicVolume"/>
+			<method name="MusicVolume"/>
+			<method name="MusicVolume"/>
+			<method name="MusicVolume"/>
+			<method name="SFXVolume"/>
+			<method name="SFXVolume"/>
+			<method name="SFXVolume"/>
+			<method name="SFXVolume"/>
+			<method name="ToggleMusic"/>
+			<method name="ToggleMusic"/>
+			<method name="ToggleMusic"/>
+			<method name="ToggleMusic"/>
+			<method name="ToggleSFX"/>
+			<method name="ToggleSFX"/>
+			<method name="ToggleSFX"/>
+			<method name="ToggleSFX"/>
+		</type>
+	</assembly>
+	<assembly fullname="Unity.RenderPipelines.Core.Runtime" ignoreIfMissing="1">
+		<type fullname="UnityEngine.Rendering.UI.DebugUIHandlerButton">
+			<method name="OnAction"/>
+		</type>
+		<type fullname="UnityEngine.Rendering.UI.DebugUIHandlerIntField">
+			<method name="OnDecrement"/>
+			<method name="OnDecrement"/>
+			<method name="OnIncrement"/>
+			<method name="OnIncrement"/>
+		</type>
+		<type fullname="UnityEngine.Rendering.UI.DebugUIHandlerObjectPopupField">
+			<method name="OnDecrement"/>
+			<method name="OnIncrement"/>
+		</type>
+		<type fullname="UnityEngine.Rendering.UI.DebugUIHandlerPanel">
+			<method name="OnScrollbarClicked"/>
+			<method name="OnScrollbarClicked"/>
+			<method name="ResetDebugManager"/>
+		</type>
+		<type fullname="UnityEngine.Rendering.UI.DebugUIHandlerUIntField">
+			<method name="OnDecrement"/>
+			<method name="OnDecrement"/>
+			<method name="OnIncrement"/>
+			<method name="OnIncrement"/>
+		</type>
+	</assembly>
+</linker>

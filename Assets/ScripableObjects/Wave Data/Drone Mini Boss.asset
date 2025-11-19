@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd657d78acfeb1642b049976c92a318e, type: 3}
+  m_Name: Drone Mini Boss
+  m_EditorClassIdentifier: 
+  possibleSpawnPrefabs:
+  - {fileID: 8047590303189892659, guid: 3a8ed53ab57b0d945a299a6d79b32748, type: 3}
+  spawnInterval: {x: 1, y: 1}
+  spawnsPerTick: {x: 1, y: 1}
+  duration: 1
+  startingCount: 0
+  totalSpawns: 1
+  exitCondition: -1
+  mustKillAll: 0
+  spawnCount: 0

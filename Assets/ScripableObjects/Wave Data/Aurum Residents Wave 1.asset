@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd657d78acfeb1642b049976c92a318e, type: 3}
+  m_Name: Aurum Residents Wave 1
+  m_EditorClassIdentifier: 
+  possibleSpawnPrefabs:
+  - {fileID: 168322186747668797, guid: 703de319a00c9b9488f65ac13ded9197, type: 3}
+  - {fileID: 8047590303189892659, guid: a859dcde17b42f5449215125099b6a9d, type: 3}
+  - {fileID: 168322186747668797, guid: aa417bed41887c84cb1b3af27f04a90f, type: 3}
+  - {fileID: 8047590303189892659, guid: 37e3fec3ef758644a801163ac87c15df, type: 3}
+  - {fileID: 8047590303189892659, guid: 9e398ab3f1e4af84797432e77fad7de6, type: 3}
+  spawnInterval: {x: 1, y: 2}
+  spawnsPerTick: {x: 4, y: 5}
+  duration: 60
+  startingCount: 20
+  totalSpawns: 500
+  exitCondition: 1
+  mustKillAll: 0
+  spawnCount: 0

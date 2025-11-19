@@ -1,0 +1,232 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6252afc70c6551143a1e02d864fa5d09, type: 3}
+  m_Name: Michael Brush Weapon
+  m_EditorClassIdentifier: 
+  icon: {fileID: 21300000, guid: 300c14e86642e11428b0322c2f4539f1, type: 3}
+  maxLevel: 7
+  evolutionData: []
+  behaviour: MichaelBrushWeapon
+  baseStats:
+    name: Michael's Brush
+    description: Michael's favorite brush for painting. Slash the enemy with the
+      paint brush dealing 30 damage to the enemy
+    projectilePrefab: {fileID: 2341943028180718045, guid: 679f483bce732614b93a2dafe7f885d6, type: 3}
+    laserPrefab: {fileID: 0}
+    auraPrefab: {fileID: 0}
+    splashEffect: {fileID: 0}
+    hitEffect: {fileID: 0}
+    procEffect: {fileID: 0}
+    spawnVariance:
+      serializedVersion: 2
+      x: 1
+      y: 0
+      width: 0
+      height: 0
+    lifeSpan: 0.35
+    damage: 30
+    damageVariance: 5
+    area: 1.5
+    speed: 0
+    cooldown: 2.5
+    projectileInterval: 0.5
+    knockback: 1
+    number: 1
+    piercing: 99
+    maxInstances: 99
+    appliedBuffs: []
+  linearGrowth:
+  - name: Lv.2
+    description: Increase the area by 1 and knockback by 0.2
+    projectilePrefab: {fileID: 0}
+    laserPrefab: {fileID: 0}
+    auraPrefab: {fileID: 0}
+    splashEffect: {fileID: 0}
+    hitEffect: {fileID: 0}
+    procEffect: {fileID: 0}
+    spawnVariance:
+      serializedVersion: 2
+      x: 1
+      y: 0
+      width: 0
+      height: 0
+    lifeSpan: 0
+    damage: 0
+    damageVariance: 0
+    area: 1
+    speed: 0
+    cooldown: 0
+    projectileInterval: 0
+    knockback: 0.2
+    number: 0
+    piercing: 0
+    maxInstances: 0
+    appliedBuffs: []
+  - name: Lv.3
+    description: Incrase damage dealt by 10 and number of attack by 1
+    projectilePrefab: {fileID: 0}
+    laserPrefab: {fileID: 0}
+    auraPrefab: {fileID: 0}
+    splashEffect: {fileID: 0}
+    hitEffect: {fileID: 0}
+    procEffect: {fileID: 0}
+    spawnVariance:
+      serializedVersion: 2
+      x: 1
+      y: 0
+      width: 0
+      height: 0
+    lifeSpan: 0
+    damage: 10
+    damageVariance: 0
+    area: 0
+    speed: 0
+    cooldown: 0
+    projectileInterval: 0
+    knockback: 0
+    number: 1
+    piercing: 0
+    maxInstances: 0
+    appliedBuffs: []
+  - name: Lv.4
+    description: Decrease cooldown by 0.3 and increase damage by 10
+    projectilePrefab: {fileID: 0}
+    laserPrefab: {fileID: 0}
+    auraPrefab: {fileID: 0}
+    splashEffect: {fileID: 0}
+    hitEffect: {fileID: 0}
+    procEffect: {fileID: 0}
+    spawnVariance:
+      serializedVersion: 2
+      x: 1
+      y: 0
+      width: 0
+      height: 0
+    lifeSpan: 0
+    damage: 10
+    damageVariance: 0
+    area: 0
+    speed: 0
+    cooldown: 0.3
+    projectileInterval: 0
+    knockback: 0
+    number: 0
+    piercing: 0
+    maxInstances: 0
+    appliedBuffs: []
+  - name: Lv.5
+    description: Increase the number of attack by 1 and knockback by 0.4
+    projectilePrefab: {fileID: 0}
+    laserPrefab: {fileID: 0}
+    auraPrefab: {fileID: 0}
+    splashEffect: {fileID: 0}
+    hitEffect: {fileID: 0}
+    procEffect: {fileID: 0}
+    spawnVariance:
+      serializedVersion: 2
+      x: 1
+      y: 0
+      width: 0
+      height: 0
+    lifeSpan: 0
+    damage: 0
+    damageVariance: 0
+    area: 0
+    speed: 0
+    cooldown: 0
+    projectileInterval: 0
+    knockback: 0.4
+    number: 1
+    piercing: 0
+    maxInstances: 0
+    appliedBuffs: []
+  - name: Lv.6
+    description: Increase the area by 1.5
+    projectilePrefab: {fileID: 0}
+    laserPrefab: {fileID: 0}
+    auraPrefab: {fileID: 0}
+    splashEffect: {fileID: 0}
+    hitEffect: {fileID: 0}
+    procEffect: {fileID: 0}
+    spawnVariance:
+      serializedVersion: 2
+      x: 1.5
+      y: 0
+      width: 0
+      height: 0
+    lifeSpan: 0
+    damage: 0
+    damageVariance: 0
+    area: 1.5
+    speed: 0
+    cooldown: 0
+    projectileInterval: 0
+    knockback: 0
+    number: 0
+    piercing: 0
+    maxInstances: 0
+    appliedBuffs: []
+  - name: Lv.7
+    description: Increase damage by 15 and number of attack by 1 and decrease the
+      cooldown by 0.4
+    projectilePrefab: {fileID: 0}
+    laserPrefab: {fileID: 0}
+    auraPrefab: {fileID: 0}
+    splashEffect: {fileID: 0}
+    hitEffect: {fileID: 0}
+    procEffect: {fileID: 0}
+    spawnVariance:
+      serializedVersion: 2
+      x: 1.5
+      y: 0
+      width: 0
+      height: 0
+    lifeSpan: 0
+    damage: 15
+    damageVariance: 0
+    area: 0
+    speed: 0
+    cooldown: 0.4
+    projectileInterval: 0
+    knockback: 0
+    number: 1
+    piercing: 0
+    maxInstances: 0
+    appliedBuffs: []
+  randomGrowth:
+  - name: 
+    description: 
+    projectilePrefab: {fileID: 0}
+    laserPrefab: {fileID: 0}
+    auraPrefab: {fileID: 0}
+    splashEffect: {fileID: 0}
+    hitEffect: {fileID: 0}
+    procEffect: {fileID: 0}
+    spawnVariance:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    lifeSpan: 0
+    damage: 1
+    damageVariance: 0
+    area: 0
+    speed: 0
+    cooldown: 0
+    projectileInterval: 0
+    knockback: 0
+    number: 0
+    piercing: 0
+    maxInstances: 0
+    appliedBuffs: []
+  useMouseAim: 0

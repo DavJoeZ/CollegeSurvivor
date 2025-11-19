@@ -1,0 +1,249 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6252afc70c6551143a1e02d864fa5d09, type: 3}
+  m_Name: Noir's Hot Coffee Weapon
+  m_EditorClassIdentifier: 
+  icon: {fileID: 21300000, guid: 4dc25f1637311db428b67138fc578b1a, type: 3}
+  maxLevel: 7
+  evolutionData:
+  - name: Anthony's Experiment #72
+    condition: 1
+    consumes: 2
+    evolutionLevel: 7
+    catalysts:
+    - itemType: {fileID: 11400000, guid: d1070cc4be476db4ea7873e093190401, type: 2}
+      level: 7
+    outcome:
+      itemType: {fileID: 11400000, guid: c46a9ae2af3209b489afa6763a805ffa, type: 2}
+      level: 1
+  behaviour: ProjectileWeapon
+  baseStats:
+    name: Noir's Hot Coffee
+    description: Hot Coffee from Noir Cafe. Throw a hot cup of coffee at the enemy
+      dealing 25 damage and inflict the onfire debuff to enemy
+    projectilePrefab: {fileID: 1442383363148906306, guid: 4eddbd0e4b9778247a3997f7764bdb6b, type: 3}
+    laserPrefab: {fileID: 0}
+    auraPrefab: {fileID: 0}
+    splashEffect: {fileID: 5469432459126825469, guid: 2b1e864c39d3a7b4990f0b195c8f7bf7, type: 3}
+    lingeringAuraPrefab: {fileID: 0}
+    hitEffect: {fileID: 0}
+    procEffect: {fileID: 0}
+    spawnVariance:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    lifeSpan: 2
+    damage: 25
+    damageVariance: 3
+    area: 1
+    speed: 10
+    cooldown: 1.2
+    projectileInterval: 0.1
+    knockback: 0
+    number: 1
+    piercing: 1
+    maxInstances: 99
+    appliedBuffs: []
+  linearGrowth:
+  - name: Lv.2
+    description: Increase attack speed a bit
+    projectilePrefab: {fileID: 0}
+    laserPrefab: {fileID: 0}
+    auraPrefab: {fileID: 0}
+    splashEffect: {fileID: 0}
+    lingeringAuraPrefab: {fileID: 0}
+    hitEffect: {fileID: 0}
+    procEffect: {fileID: 0}
+    spawnVariance:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    lifeSpan: 0
+    damage: 0
+    damageVariance: 0
+    area: 0
+    speed: 0
+    cooldown: 0.2
+    projectileInterval: 0
+    knockback: 0
+    number: 0
+    piercing: 0
+    maxInstances: 0
+    appliedBuffs: []
+  - name: Lv.3
+    description: Increase damage by 10 and area a bit
+    projectilePrefab: {fileID: 0}
+    laserPrefab: {fileID: 0}
+    auraPrefab: {fileID: 0}
+    splashEffect: {fileID: 0}
+    lingeringAuraPrefab: {fileID: 0}
+    hitEffect: {fileID: 0}
+    procEffect: {fileID: 0}
+    spawnVariance:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    lifeSpan: 0
+    damage: 10
+    damageVariance: 0
+    area: 0.3
+    speed: 0
+    cooldown: 0
+    projectileInterval: 0
+    knockback: 0
+    number: 0
+    piercing: 0
+    maxInstances: 0
+    appliedBuffs: []
+  - name: Lv.4
+    description: Increase projectile speed a bit and number of attack  by 1
+    projectilePrefab: {fileID: 0}
+    laserPrefab: {fileID: 0}
+    auraPrefab: {fileID: 0}
+    splashEffect: {fileID: 0}
+    lingeringAuraPrefab: {fileID: 0}
+    hitEffect: {fileID: 0}
+    procEffect: {fileID: 0}
+    spawnVariance:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    lifeSpan: 0
+    damage: 0
+    damageVariance: 0
+    area: 0
+    speed: 4
+    cooldown: 0
+    projectileInterval: 0
+    knockback: 0
+    number: 1
+    piercing: 0
+    maxInstances: 0
+    appliedBuffs: []
+  - name: Lv.5
+    description: increase attack speed a bit
+    projectilePrefab: {fileID: 0}
+    laserPrefab: {fileID: 0}
+    auraPrefab: {fileID: 0}
+    splashEffect: {fileID: 0}
+    lingeringAuraPrefab: {fileID: 0}
+    hitEffect: {fileID: 0}
+    procEffect: {fileID: 0}
+    spawnVariance:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    lifeSpan: 0
+    damage: 0
+    damageVariance: 0
+    area: 0
+    speed: 0
+    cooldown: 0.2
+    projectileInterval: 0
+    knockback: 0
+    number: 0
+    piercing: 0
+    maxInstances: 0
+    appliedBuffs: []
+  - name: Lv.6
+    description: Increase area a bit and damage by 5
+    projectilePrefab: {fileID: 0}
+    laserPrefab: {fileID: 0}
+    auraPrefab: {fileID: 0}
+    splashEffect: {fileID: 0}
+    lingeringAuraPrefab: {fileID: 0}
+    hitEffect: {fileID: 0}
+    procEffect: {fileID: 0}
+    spawnVariance:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    lifeSpan: 0
+    damage: 5
+    damageVariance: 0
+    area: 0.2
+    speed: 0
+    cooldown: 0
+    projectileInterval: 0
+    knockback: 0
+    number: 0
+    piercing: 0
+    maxInstances: 0
+    appliedBuffs: []
+  - name: Lv.7
+    description: Increase overall stats by a bit
+    projectilePrefab: {fileID: 0}
+    laserPrefab: {fileID: 0}
+    auraPrefab: {fileID: 0}
+    splashEffect: {fileID: 0}
+    lingeringAuraPrefab: {fileID: 0}
+    hitEffect: {fileID: 0}
+    procEffect: {fileID: 0}
+    spawnVariance:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    lifeSpan: 0
+    damage: 10
+    damageVariance: 0
+    area: 0.2
+    speed: 0.2
+    cooldown: 0
+    projectileInterval: 0
+    knockback: 0
+    number: 1
+    piercing: 0
+    maxInstances: 0
+    appliedBuffs: []
+  randomGrowth:
+  - name: 
+    description: 
+    projectilePrefab: {fileID: 0}
+    laserPrefab: {fileID: 0}
+    auraPrefab: {fileID: 0}
+    splashEffect: {fileID: 0}
+    lingeringAuraPrefab: {fileID: 0}
+    hitEffect: {fileID: 0}
+    procEffect: {fileID: 0}
+    spawnVariance:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    lifeSpan: 0
+    damage: 2
+    damageVariance: 0
+    area: 0
+    speed: 0
+    cooldown: 0
+    projectileInterval: 0
+    knockback: 0
+    number: 0
+    piercing: 0
+    maxInstances: 0
+    appliedBuffs: []
+  useMouseAim: 1

@@ -1,0 +1,117 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 52
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d80edd6caba93514eb01722041fe50b4, type: 3}
+  m_Name: Random Brush
+  m_EditorClassIdentifier: 
+  m_Cells:
+  - m_Tile: {fileID: 11400000, guid: 70377c764ee8cb14ca5780dd127e135a, type: 2}
+    m_Matrix:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_TileChangeDataList: []
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Pivot: {x: 0, y: 0, z: 0}
+  m_CanChangeZPosition: 0
+  m_FloodFillContiguousOnly: 1
+  m_LastPickedLayout: 0
+  m_LastPickedCellSwizzle: 0
+  m_LastPickedCellSize: {x: 1, y: 1, z: 0}
+  m_LastPickedCellGap: {x: 0, y: 0, z: 0}
+  randomTileSetSize: {x: 1, y: 1, z: 1}
+  randomTileSets:
+  - randomTiles:
+    - {fileID: 11400000, guid: 21021a312cea8064ea22bd56fa29e896, type: 2}
+  - randomTiles:
+    - {fileID: 11400000, guid: a0bb27eac93610b4098eec980cfe8732, type: 2}
+  - randomTiles:
+    - {fileID: 11400000, guid: d73eb28a127e8164d8a4f265390107c8, type: 2}
+  randomTileChangeDataSets:
+  - randomTileChangeData:
+    - m_Position: {x: 6, y: 2, z: 0}
+      m_TileAsset: {fileID: 11400000, guid: 21021a312cea8064ea22bd56fa29e896, type: 2}
+      m_Color: {r: 1, g: 1, b: 1, a: 1}
+      m_Transform:
+        e00: 1
+        e01: 0
+        e02: 0
+        e03: 0
+        e10: 0
+        e11: 1
+        e12: 0
+        e13: 0
+        e20: 0
+        e21: 0
+        e22: 1
+        e23: 0
+        e30: 0
+        e31: 0
+        e32: 0
+        e33: 1
+  - randomTileChangeData:
+    - m_Position: {x: 6, y: 2, z: 0}
+      m_TileAsset: {fileID: 11400000, guid: a0bb27eac93610b4098eec980cfe8732, type: 2}
+      m_Color: {r: 1, g: 1, b: 1, a: 1}
+      m_Transform:
+        e00: 1
+        e01: 0
+        e02: 0
+        e03: 0
+        e10: 0
+        e11: 1
+        e12: 0
+        e13: 0
+        e20: 0
+        e21: 0
+        e22: 1
+        e23: 0
+        e30: 0
+        e31: 0
+        e32: 0
+        e33: 1
+  - randomTileChangeData:
+    - m_Position: {x: 7, y: 1, z: 0}
+      m_TileAsset: {fileID: 11400000, guid: d73eb28a127e8164d8a4f265390107c8, type: 2}
+      m_Color: {r: 1, g: 1, b: 1, a: 1}
+      m_Transform:
+        e00: 1
+        e01: 0
+        e02: 0
+        e03: 0
+        e10: 0
+        e11: 1
+        e12: 0
+        e13: 0
+        e20: 0
+        e21: 0
+        e22: 1
+        e23: 0
+        e30: 0
+        e31: 0
+        e32: 0
+        e33: 1
+  pickRandomTiles: 0
+  addToRandomTiles: 1

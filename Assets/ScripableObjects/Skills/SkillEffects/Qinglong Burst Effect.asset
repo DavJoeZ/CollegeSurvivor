@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6252afc70c6551143a1e02d864fa5d09, type: 3}
+  m_Name: Qinglong Burst Effect
+  m_EditorClassIdentifier: 
+  icon: {fileID: 21300000, guid: f949985bbf0b6c144831994dacffd56a, type: 3}
+  maxLevel: 1
+  evolutionData: []
+  behaviour: QingLongBurstWeapon
+  baseStats:
+    name: Qinglong Burst
+    description: 
+    projectilePrefab: {fileID: 0}
+    laserPrefab: {fileID: 0}
+    auraPrefab: {fileID: 0}
+    splashEffect: {fileID: 0}
+    lingeringAuraPrefab: {fileID: 0}
+    hitEffect: {fileID: 7425670017891266602, guid: 01928f69940e88443859202a209b45cb, type: 3}
+    procEffect: {fileID: 0}
+    spawnVariance:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    lifeSpan: 0
+    damage: 0
+    damageVariance: 0
+    area: 1
+    speed: 0
+    cooldown: 0
+    projectileInterval: 0.01
+    knockback: 0
+    number: 1
+    piercing: 0
+    maxInstances: 99
+    appliedBuffs: []
+  linearGrowth: []
+  randomGrowth: []
+  useMouseAim: 0

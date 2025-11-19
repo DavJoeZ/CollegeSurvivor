@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6252afc70c6551143a1e02d864fa5d09, type: 3}
+  m_Name: Anthony Experiment #72
+  m_EditorClassIdentifier: 
+  icon: {fileID: 21300000, guid: 867baacb1603fbb4f8bf594514574238, type: 3}
+  maxLevel: 1
+  evolutionData: []
+  behaviour: ProjectileWeapon
+  baseStats:
+    name: Anthony's Experiment #72
+    description: Product of anthony experiment on trying to make a new coffee blend...
+      it was not a good experiment
+    projectilePrefab: {fileID: 1442383363148906306, guid: 2dd781e78a964b64884dbf7a369f30f3, type: 3}
+    laserPrefab: {fileID: 0}
+    auraPrefab: {fileID: 0}
+    splashEffect: {fileID: 5469432459126825469, guid: 2b1e864c39d3a7b4990f0b195c8f7bf7, type: 3}
+    lingeringAuraPrefab: {fileID: 7859205306149921907, guid: ab423c6f9d4a8234dbc258ceb5b9df36, type: 3}
+    hitEffect: {fileID: 0}
+    procEffect: {fileID: 0}
+    spawnVariance:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    lifeSpan: 5
+    damage: 70
+    damageVariance: 5
+    area: 2
+    speed: 18
+    cooldown: 0.8
+    projectileInterval: 0.1
+    knockback: 0
+    number: 3
+    piercing: 1
+    maxInstances: 99
+    appliedBuffs: []
+  linearGrowth: []
+  randomGrowth: []
+  useMouseAim: 1

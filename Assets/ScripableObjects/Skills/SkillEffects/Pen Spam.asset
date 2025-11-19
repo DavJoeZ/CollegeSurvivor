@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6252afc70c6551143a1e02d864fa5d09, type: 3}
+  m_Name: Pen Spam
+  m_EditorClassIdentifier: 
+  icon: {fileID: 21300000, guid: 6be5330d9fdb988409b6cd23d44e6b8b, type: 3}
+  maxLevel: 0
+  evolutionData: []
+  behaviour: ProjectileWeapon
+  baseStats:
+    name: Pen Spam
+    description: 
+    projectilePrefab: {fileID: 6475390835903290934, guid: faef5a05dcdfc394ea90df91aba4c9e6, type: 3}
+    laserPrefab: {fileID: 0}
+    auraPrefab: {fileID: 0}
+    splashEffect: {fileID: 0}
+    lingeringAuraPrefab: {fileID: 0}
+    hitEffect: {fileID: 0}
+    procEffect: {fileID: 0}
+    spawnVariance:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    lifeSpan: 5
+    damage: 60
+    damageVariance: 5
+    area: 2
+    speed: 4
+    cooldown: 0.2
+    projectileInterval: 0.1
+    knockback: 0.1
+    number: 1
+    piercing: 4
+    maxInstances: 100
+    appliedBuffs: []
+  linearGrowth: []
+  randomGrowth: []
+  useMouseAim: 0

@@ -1,0 +1,3 @@
+repository "CollegeSurvivor/Project_game_david@18968087492868@cloud"
+  path "/"
+    smartbranch "/main"
